@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/towingmonster.com.ico",
     "slug": "towing-monster",
     "status": "up",
-    "uptime": "98.28%",
+    "uptime": "98.30%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.28%",
+    "uptimeYear": "98.30%",
     "time": 937,
     "timeDay": 586,
-    "timeWeek": 420,
+    "timeWeek": 396,
     "timeMonth": 476,
     "timeYear": 937,
     "dailyMinutesDown": {
@@ -25,15 +25,15 @@
     "url": "https://simulate.email",
     "icon": "https://icons.duckduckgo.com/ip3/simulate.email.ico",
     "slug": "email-simulator",
-    "status": "up",
-    "uptime": "93.18%",
-    "uptimeDay": "38.97%",
-    "uptimeWeek": "86.18%",
-    "uptimeMonth": "90.34%",
-    "uptimeYear": "93.18%",
+    "status": "down",
+    "uptime": "93.23%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "88.14%",
+    "uptimeMonth": "90.32%",
+    "uptimeYear": "93.23%",
     "time": 766,
-    "timeDay": 935,
-    "timeWeek": 593,
+    "timeDay": 961,
+    "timeWeek": 570,
     "timeMonth": 713,
     "timeYear": 766,
     "dailyMinutesDown": {
@@ -49,7 +49,8 @@
       "2026-12-15": 492,
       "2026-12-14": 784,
       "2026-12-19": 174,
-      "2026-12-21": 1012
+      "2026-12-21": 1012,
+      "2026-12-22": 10
     }
   },
   {
@@ -57,15 +58,15 @@
     "url": "https://michalwyciszkiewicz.com",
     "icon": "https://icons.duckduckgo.com/ip3/michalwyciszkiewicz.com.ico",
     "slug": "mw-portfolio",
-    "status": "up",
-    "uptime": "94.10%",
-    "uptimeDay": "38.96%",
-    "uptimeWeek": "86.27%",
-    "uptimeMonth": "90.40%",
-    "uptimeYear": "94.10%",
+    "status": "down",
+    "uptime": "94.15%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "88.28%",
+    "uptimeMonth": "90.39%",
+    "uptimeYear": "94.15%",
     "time": 356,
-    "timeDay": 499,
-    "timeWeek": 355,
+    "timeDay": 560,
+    "timeWeek": 335,
     "timeMonth": 314,
     "timeYear": 356,
     "dailyMinutesDown": {
@@ -80,7 +81,8 @@
       "2026-12-15": 492,
       "2026-12-14": 779,
       "2026-12-19": 169,
-      "2026-12-21": 1007
+      "2026-12-21": 1007,
+      "2026-12-22": 5
     }
   },
   {
@@ -88,15 +90,15 @@
     "url": "https://qrfreebee.com",
     "icon": "https://icons.duckduckgo.com/ip3/qrfreebee.com.ico",
     "slug": "qr-free-bee",
-    "status": "up",
-    "uptime": "93.26%",
-    "uptimeDay": "38.96%",
-    "uptimeWeek": "86.37%",
+    "status": "down",
+    "uptime": "93.32%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "88.42%",
     "uptimeMonth": "90.45%",
-    "uptimeYear": "93.26%",
+    "uptimeYear": "93.32%",
     "time": 355,
-    "timeDay": 389,
-    "timeWeek": 321,
+    "timeDay": 416,
+    "timeWeek": 309,
     "timeMonth": 371,
     "timeYear": 355,
     "dailyMinutesDown": {
@@ -111,7 +113,8 @@
       "2026-12-15": 492,
       "2026-12-14": 774,
       "2026-12-19": 164,
-      "2026-12-21": 1003
+      "2026-12-21": 1003,
+      "2026-12-22": 0
     }
   }
 ]
