@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/towingmonster.com.ico",
     "slug": "towing-monster",
     "status": "up",
-    "uptime": "98.47%",
+    "uptime": "98.48%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.47%",
+    "uptimeYear": "98.48%",
     "time": 878,
     "timeDay": 580,
     "timeWeek": 357,
@@ -25,12 +25,12 @@
     "url": "https://simulate.email",
     "icon": "https://icons.duckduckgo.com/ip3/simulate.email.ico",
     "slug": "email-simulator",
-    "status": "up",
-    "uptime": "92.77%",
-    "uptimeDay": "66.47%",
-    "uptimeWeek": "89.90%",
-    "uptimeMonth": "86.90%",
-    "uptimeYear": "92.77%",
+    "status": "down",
+    "uptime": "92.78%",
+    "uptimeDay": "75.81%",
+    "uptimeWeek": "89.80%",
+    "uptimeMonth": "86.88%",
+    "uptimeYear": "92.78%",
     "time": 736,
     "timeDay": 688,
     "timeWeek": 564,
@@ -55,7 +55,8 @@
       "2026-12-25": 139,
       "2026-12-26": 164,
       "2026-12-30": 371,
-      "2026-12-31": 483
+      "2026-12-31": 483,
+      "2027-01-01": 10
     }
   },
   {
@@ -63,12 +64,12 @@
     "url": "https://michalwyciszkiewicz.com",
     "icon": "https://icons.duckduckgo.com/ip3/michalwyciszkiewicz.com.ico",
     "slug": "mw-portfolio",
-    "status": "up",
-    "uptime": "93.61%",
-    "uptimeDay": "66.81%",
-    "uptimeWeek": "90.05%",
-    "uptimeMonth": "87.01%",
-    "uptimeYear": "93.61%",
+    "status": "down",
+    "uptime": "93.62%",
+    "uptimeDay": "76.14%",
+    "uptimeWeek": "90.00%",
+    "uptimeMonth": "87.00%",
+    "uptimeYear": "93.62%",
     "time": 351,
     "timeDay": 360,
     "timeWeek": 312,
@@ -92,7 +93,8 @@
       "2026-12-25": 134,
       "2026-12-26": 160,
       "2026-12-30": 366,
-      "2026-12-31": 478
+      "2026-12-31": 478,
+      "2027-01-01": 5
     }
   },
   {
@@ -100,12 +102,12 @@
     "url": "https://qrfreebee.com",
     "icon": "https://icons.duckduckgo.com/ip3/qrfreebee.com.ico",
     "slug": "qr-free-bee",
-    "status": "up",
-    "uptime": "92.88%",
-    "uptimeDay": "67.14%",
+    "status": "down",
+    "uptime": "92.90%",
+    "uptimeDay": "76.48%",
     "uptimeWeek": "90.19%",
     "uptimeMonth": "87.12%",
-    "uptimeYear": "92.88%",
+    "uptimeYear": "92.90%",
     "time": 344,
     "timeDay": 340,
     "timeWeek": 272,
@@ -129,7 +131,8 @@
       "2026-12-25": 129,
       "2026-12-26": 155,
       "2026-12-30": 361,
-      "2026-12-31": 473
+      "2026-12-31": 473,
+      "2027-01-01": 0
     }
   }
 ]
